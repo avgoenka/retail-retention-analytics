@@ -1,0 +1,10 @@
+name: retail_retention
+version: "1.0.0"
+config-version: 2
+profile: retail_retention
+
+model-paths: ["models"]
+
+models:
+  retail_retention:
+    +materialized: view

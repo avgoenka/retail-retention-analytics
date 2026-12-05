@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: retail_raw
+    database: retail-retention-analytics
+    schema: retail_raw
+    tables:
+      - name: transactions
