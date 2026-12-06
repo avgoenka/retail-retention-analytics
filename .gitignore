@@ -3,3 +3,7 @@ __pycache__/
 .DS_Store
 data/raw/
 .env
+
+# dbt build output
+/logs/
+/target/

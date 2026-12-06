@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: mart_customer_segments
+    description: One row per identified customer with RFM as of November 30, 2011.
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_segment
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - One-time buyer
+                  - Recent repeat buyer
+                  - Win-back candidate
+                  - Other lapsed repeat buyer

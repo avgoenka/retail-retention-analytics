@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: int_retail_purchase_invoices
+    description: One row per invoice with at least one paid purchase line.
+    columns:
+      - name: invoice_id
+        data_tests:
+          - not_null
+          - unique
+          
